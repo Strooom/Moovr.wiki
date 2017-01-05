@@ -7,7 +7,7 @@ What makes Mooov unique ?
 
 ## hardware
 Many existing CNC controller run either on an Arduino, or on a Linux PC. CNC Controllers on the Arduino are constrained by its limitations in ROM, RAM and CPU throughput. A PC has much more resources, but this platform is not designed for real-time processing and as such it is difficult to achieve accurate control of the motors.
-**ARM**-based uControllers, such as the Teensy provide a good compromise : plenty of HW resources for a reasonable cost and tru real-time performance.
+**ARM**-based uControllers, such as the Teensy provide a good compromise : plenty of HW resources for a reasonable cost and true real-time performance.
 
 ## trajectory and speed control
 Moving the CNC along the correct path, at the correct speed requires lots of calculations. Todays uControllers allow to do accurate **6 axis linear** and **helical** movement. At the same time they allow for higher-order speed profiles, optimizing the forces, speed and acceleration of the machine.

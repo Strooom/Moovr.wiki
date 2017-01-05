@@ -3,6 +3,11 @@
 **A**: Yes it could, but the amount of RAM (2K) is too small to have decent buffer sizes. The amount of CPU-cycles, and the 8-bit architecture of the At328 controller are insufficient to achieve the high motion speeds that you want. If you want a CNC controller running on an Arduino, go to GRBL. It's about the best you can get on an Arduino
 ***
 **Q2**: Why the Teensy 3.5 ?
+
+**A**: In fact Mooov should not just run on 1 specific uController. Most of its code will be hardware independent. Yet for real-time performance you need interrupts, timers. Furthermore the controller communicates via some interfaces that most likely have some hardware support (serial, USB, SD-card). As a first target we selected the Teensy 3.5 because of the following:  
+* powerful Cortex M4F processor, with hardware floating point  
+* a high quality design at a fair price  
+
 ***
 **Q3**: Is Mooov open software ?
 

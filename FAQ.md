@@ -5,7 +5,7 @@
 **Q2**: Why the Teensy 3.5 ?
 
 **A**: In fact Mooov should not just run on 1 specific uController. Most of its code will be hardware independent. Yet for real-time performance you need interrupts, timers. Furthermore the controller communicates via some interfaces that most likely have some hardware support (serial, USB, SD-card). As a first target we selected the Teensy 3.5 because of the following:  
-* powerful Cortex M4F processor, with hardware floating point  
+* powerful Cortex M4F processor, with hardware floating point. Extensive set of peripherals : timers, communications, etc.  
 * a high quality design at a fair price  
 
 ***

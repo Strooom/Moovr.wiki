@@ -5,3 +5,8 @@
 
 **Q**: Why the Teensy 3.5 ?
 
+
+
+**Q**: Is Mooov open software ?
+
+**A**: Yes, it is open source, all the source code is on Github. The license is a [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/3.0/).

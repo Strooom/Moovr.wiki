@@ -2,4 +2,4 @@ CNC machines are powerful machines : motors running at high voltages / high curr
 On the other hand, the uController is a fragile device : running at 3.3V - 120 MHz.  
 
 Mooov thinks it is not a good practice to put all that on a single board. As there are plenty of good stepper-motor drivers, power supplies, solid-state relays, the CNC controller should just properly interface to those standard components.
-Mooov drives opto-coupled stepper drivers and solid-state relays. It reads it's buttons and limit-swtiches from opto-coupled inputs.
+Mooov drives opto-coupled stepper drivers and solid-state relays. It reads it's buttons and limit-switches from opto-coupled inputs.

@@ -2,8 +2,8 @@ Mooov is CNC Controller
 
 What makes Mooov unique ?
 1. runs on low-cost, easy available hardware
-2. high-quality trajectory and speed control
-3. simple design for high reliability
+1. high-quality trajectory and speed control
+1. simple design for high reliability
 
 ## hardware
 Many existing CNC controller run either on an Arduino, or on a Linux PC. CNC Controllers on the Arduino are constrained by its limitations in ROM, RAM and CPU throughput. A PC has much more resources, but this platform is not designed for real-time processing and as such it is difficult to achieve accurate control of the motors.

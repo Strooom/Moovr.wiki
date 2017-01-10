@@ -25,4 +25,6 @@ In case of the Teensy 3.5, this processor comes in the NXP K64 which offers
 * SD-card, which can be used to store settings and/or G-Code (sub)programs  
 * Digital to Analog convertors - DAC, which can control Spindle speeds (or laser power) with high accuracy
 * Programmable interrupt priorities, so the real-time tasks can get priority on all the other stuff.
-* There is still an upgrade path with Teensy 3.6, pin compatible, with more throughput.
+* There is still an upgrade path with Teensy 3.6, pin compatible, with more throughput.  
+
+![Teensy 3.5](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Teensy%203.5%20Front.jpg)

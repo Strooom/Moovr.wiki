@@ -14,3 +14,15 @@ The interface towards the uController is opto-coupled and standardized (enable, 
 Limit Switches indicate to the controller that the machine is trying to move beyond its limits. Reliable Limit Switches are not an easy thing : with its many powerfull motors moving all at the same time, a CNC is an electromagnetically noisy environment. The result is that the sensitive digital input of the controller may detect a false positive, ie. think that a limit switch is closed, while actually it is only an electromagnetic spike on one of the wires. The below scheme is one of the better ways to defend yourself against this. Use shielded wires if possible for maximum EMI resistance.
 
 ![Limit Switches](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Limit%20Switches.png)
+
+## The Microcontroller  
+Currently we are targeting the Teensy 3.5 controller, for the following reasons:
+* ARM Cortex M4F processor, 32-bit running at 120 MHz  
+* The M4F supports floating point calculations in hardware. These calculations are used extensively in the controller software  
+In case of the Teensy 3.5, this processor comes in the NXP K64 which offers
+* High resolution timers for accurate timing of all events
+* Interfaces such as Serial and USB  
+* SD-card, which can be used to store settings and/or G-Code (sub)programs  
+* Digital to Analog convertors - DAC, which can control Spindle speeds (or laser power) with high accuracy
+* Programmable interrupt priorities, so the real-time tasks can get priority on all the other stuff.
+* There is still an upgrade path with Teensy 3.6, pin compatible, with more throughput.

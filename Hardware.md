@@ -11,4 +11,6 @@ The interface towards the uController is opto-coupled and standardized (enable, 
 ![Stepper Motor Driver - TB6600A - Back](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Stepper%20motor%20driver%20TB6600A%20-%20Back.png)
 
 ## Limit Switches
+Limit Switches indicate to the controller that the machine is trying to move beyond its limits. Reliable Limit Switches are not an easy thing : with its many powerfull motors moving all at the same time, a CNC is an electromagnetically noisy environment. The result is that the sensitive digital input of the controller may detect a false positive, ie. think that a limit switch is closed, while actually it is only an electromagnetic spike on one of the wires. The below scheme is one of the better ways to defend yourself against this. Use shielded wires if possible for maximum EMI resistance.
 
+![Limit Switches](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Limit%20Switches.png)

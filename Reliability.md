@@ -2,7 +2,7 @@ When something goes wrong during CNC operations, this can destroy the piece you 
 That is why it is highest priority to make the CNC Controller Safe and Reliable.
 
 ### Communications
-The CNC controller receives its commmands and G-Code from a client computer, running a GUI. The connnection between them can be made with several kinds of interfaces (Serial, USB, Ethernet, Bluetooth, ..). Most popular are Serial (RS-232) and USB. The Serial RS-232 communications does not provide adequate error detection mechanisms by itself. It can use a parity-bit, but this is not strong enough, as .eg losing a complete byte is undetected, but could still cause big trouble in the machine. (Think what would happen if Z-0.100 would become Z-0100)  
+The CNC controller receives its commmands and G-Code from a client computer, running a GUI. The connection between them can be made with several kinds of interfaces (Serial, USB, Ethernet, Bluetooth, ..). Most popular are Serial (RS-232) and USB. The Serial RS-232 communications does not provide adequate error detection mechanisms by itself. It can use a parity-bit, but this is not strong enough, as .eg losing a complete byte is undetected, but could still cause big trouble in the machine. (Think what would happen if Z-0.100 would become Z-0100)  
 
 In order to provide a more secure Serial RS-232 communications, Mooov can use an error-detection scheme at the message level : each line sent will be protected with a checksum or CRC and a sequence number. After receiving an error-free message, this will be ACKnowledged to the client computer, so it cans end the next message. When errors are detected, the received message is rejected, not acknowledged, and after some time-out the clioent computer will retransmit.
 

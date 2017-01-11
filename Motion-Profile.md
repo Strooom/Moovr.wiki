@@ -12,6 +12,6 @@ Mooov can use both second-order (constant acceleration) or third-order (constant
 Trajectories and Speed-profiles are prepared in a non-real-time part of the code. These calculations are done in double precision when needed to ensure minimizing rounding errors, maximizing accuracy.
 Then the execution of the motion is done by real-time parts and here the math is single precision floating point, as this is supported in hardware.
 
-Is single-precision providing enough resolution ?  
+## Is single-precision providing enough resolution ?  
 Imagine a 3000 mm long machine, with 0.01mm resolution. So this axis can have 300 000 'positions' or roughly 18 bits.
 A single-precision float has 24-bits of resolution, so 6 bits more resolution than our machine maximum.

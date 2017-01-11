@@ -1,4 +1,3 @@
-## Reliability
 When something goes wrong during CNC operations, this can destroy the piece you are producing, ccan damage the milling tools or even the whole machine. In  a worst case it can cause injuries to the operator.  
 That is why it is highest priority to make the CNC Controller Safe and Reliable.
 

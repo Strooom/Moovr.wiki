@@ -8,6 +8,6 @@ In order to provide a more secure Serial RS-232 communications, Mooov can use an
 
 USB itself is already protected with a built-in scheme as the one described above, so the errors will be detected. Still they need to be handled in a fail-safe way..
 
-It is the intention to keep the error-detection and handling isolated in the Comms part, so it can be different among the different types of interfaces. But at the output of the Comms, we receive all messages error-free.  
+It is the intention to keep the error-detection and handling isolated in the Comms part, so it can be different among the different types of interfaces. But at the output of the Comms, we receive **all** messages, **error-free**.  
 
 ### Limit Switches

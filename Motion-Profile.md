@@ -3,7 +3,7 @@ Thus the job of the controller is to find the motion that is closest to the G-Co
 
 Machine limitations are maximum acceleration, deceleration and speed. When exceeding these, stepper-motors may loose or skip steps, a fatal malfunction in an open-loop design.
 
-Mooov can use both second-order (constant acceleration) or third-order (constant jerk) speed profile : constant jerk (mm/s^3), linear acceleration/deceleration (mm/s^2), second order speed (mm/s), third order distance (mm). This profile is a good compromise:  
+Mooov can use **both** **second-order** (constant acceleration) or **third-order** (constant jerk) speed profile : constant jerk (mm/s^3), linear acceleration/deceleration (mm/s^2), second order speed (mm/s), third order distance (mm). This profile is a good compromise:  
 * smooth movement  
 * close to fastest possible movement  
 * not too complex math, most of the calculations can be prepared out of the real-time part. The real-time part is feasible on the Cortex M4F

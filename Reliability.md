@@ -11,3 +11,13 @@ USB itself is already protected with a built-in scheme as the one described abov
 It is the intention to keep the error-detection and handling isolated in the Comms part, so it can be different among the different types of interfaces. But at the output of the Comms, we receive **all** messages, **error-free**.  
 
 ### Limit Switches
+
+### Error Handling  
+There are an endless list of things that can go wrong:  
+* each of the buffers can have underrun or overflow  
+* G-Code syntax errors  
+* 
+
+In order to keep the code simple and still properly handle all the errors, the following approach is implemented: 
+* fatal errors return immediately to the main controller  
+* non-fatal errors are logged in each module in 'lastError'. The main controller loop then regularly checks for errors and communicates them back in the status reporting.

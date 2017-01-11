@@ -3,7 +3,15 @@ Thus the job of the controller is to find the motion that is closest to the G-Co
 
 Machine limitations are maximum acceleration, deceleration and speed. When exceeding these, stepper-motors may loose or skip steps, a fatal malfunction in an open-loop design.
 
-Mooov uses a so-called third-order speed profile : constant jerk (mm/s^3), linear acceleration/deceleration (mm/s^2), second order speed (mm/s), third order distance (mm). This profile is a good compromise:  
+Mooov can use both second-order (constant acceleration) or third-order (constant jerk) speed profile : constant jerk (mm/s^3), linear acceleration/deceleration (mm/s^2), second order speed (mm/s), third order distance (mm). This profile is a good compromise:  
 * smooth movement  
 * close to fastest possible movement  
-* not too complex math, most of the calculations can be prepared out of the real-time part. The real-time part is feasible on the Cortex M4F  
+* not too complex math, most of the calculations can be prepared out of the real-time part. The real-time part is feasible on the Cortex M4F
+
+## Trajectory and Speed Calculations
+Trajectories and Speed-profiles are prepared in a non-real-time part of the code. These calculations are done in double precision when needed to ensure minimizing rounding errors, maximizing accuracy.
+Then the execution of the motion is done by real-time parts and here the math is single precision floating point, as this is supported in hardware.
+
+Is single-precision providing enough resolution ?  
+Imagine a 3000 mm long machine, with 0.01mm resolution. So this axis can have 300 000 'positions' or roughly 18 bits.
+A single-precision float has 24-bits of resolution, so 6 bits more resolution than our machine maximum.

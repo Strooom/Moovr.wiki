@@ -14,4 +14,4 @@ Then the execution of the motion is done by real-time parts and here the math is
 
 ## Is single-precision floating-point providing enough accuracy ?  
 Imagine a 3000 mm long machine, with 0.01mm resolution. So this axis can have 300 000 'positions' or roughly 18 bits.
-A single-precision float has 24-bits of resolution, so 6 bits more resolution than our machine maximum.
+A single-precision float has 24-bits of resolution, so 6 bits of 'spare' resolution on top of our machine's needs.

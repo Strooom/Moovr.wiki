@@ -37,6 +37,7 @@ enum class arcPlane : uint8_t { XY, YZ, ZX, nmbrArcPlanes };
 * variables of type arcPlane can only be assigned values in the enumeration  
 * there are no naming conflicts between values for different enumerations  
 * by adding a nmbrXXXX value at the end of the list, you always know the number of possible values, which is handy in loops or boundary checks  
+* the values will be stored in an uint8_t  
 
 
 

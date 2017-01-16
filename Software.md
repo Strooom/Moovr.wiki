@@ -27,7 +27,12 @@ Many things can (and will) go wrong in a CNC Controller. Buffers can overflow, u
 ## C++ and Object Orientation  
 Mooov is written in C++, but uses limited c++ specific features:  
 * Code is encapsulated into Classes  
-* Constants are defined as 'enum class' enumerations instead of #define statements
+* Constants are defined as 'enum class' enumerations instead of #define statements  
+
+Example:  
+```C++
+enum class arcPlane : uint8_t { XY, YZ, ZX, nmbrArcPlanes };
+```
 
 ## Coding Style  
 Mooov uses WhiteSmith coding style. 

@@ -15,5 +15,6 @@ I prefer this mechanism over a 'head' and 'tail' pointer, as I find the math mor
 *  Read from (bufferHead + bufferLevel -1) % bufferLength
 *  Write to (bufferHead + bufferLevel) % bufferLength  
 
-empty buffer? test for (bufferLevel == 0)
-full buffer? test for (bufferLevel == bufferLength) 
+## underrun, overflow  
+empty buffer? test for (bufferLevel == 0)  
+full buffer? test for (bufferLevel == bufferLength)  

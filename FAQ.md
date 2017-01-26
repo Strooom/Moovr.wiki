@@ -12,7 +12,9 @@
 ***
 **Q3**: Is Mooov open software ?
 
-**A**: Yes, it is open source, all the source code is on Github. The license is a [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/3.0/).
+**A**: It depends on how you define 'open'...  
+All the source code is on Github.  
+The license is a [CC BY-NC-SA](https://creativecommons.org/licenses/by-nc-sa/3.0/). 
 But there is more to open software than just publishing the source code... We intend to properly document the internals of Mooov so everyone can easily gain a deep understanding of how it works. This should lead to an easier entry to participate and thus more people contributing to it.
 Finally the CC license is 'NC' which boils down to 'fair share' : if you are making a profit by selling something that contains Mooov, you should get an agreement on that fair share first.
 ***

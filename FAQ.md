@@ -19,3 +19,8 @@
 But there is more to open software than just publishing the source code... We intend to properly document the internals of Mooov so everyone can easily gain a deep understanding of how it works. This should lead to an easier entry to participate and thus more people contributing to it.
 Finally the CC license is 'NC' which boils down to 'fair share' : if you are making a profit by selling something that contains Mooov, you should get an agreement on that fair share first.
 ***
+**Q4**: Why are you doing another CNC controller, we already have GRBL, SmoothieWare, TinyG, linuxCNC..
+
+**A**: The simple reason is that the above solutions do not deliver what I want. Some of them are also a very large amount of code to go through. If you want to hack them, you're either in for a long learning curve, or you build something on top of a black box of other's people software. I don't like that.
+An exception is GRBL which is quite minimalist and doing almost what I need. However it is really squeezed into its Arduino hardware. It has been ported to other HW (with more resources) but I decided it was better to learn from its legacy but still rewrite some parts from scratch.
+***

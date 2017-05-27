@@ -39,3 +39,5 @@ On top of controlling the axis motors, the CNC Controller controls several other
 All the ON/OFF devices are typically switched with relays. Traditional electromechanical relays produce a burst of EMI when switching. EMI can be drastically reduced by using Solid State Relays. The switch on and off in the zero-crossing of the AC voltage, and as such produce no EMI. There is a small voltage drop over the device, and when switching high currents they need to mounted on a heat sink.
 
 ![Solid State Relais](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Solid%20State%20Relais.jpg)
+
+![Semi Assembled Controller](https://github.com/Strooom/Mooov/blob/master/Documentation/images/2017-05-24%2021.02.25.jpg)

@@ -18,7 +18,7 @@ After experimenting with lots of limit-switch setups, I can recommend the follow
     * For the Z-axis : have two 'fingers' moving up/down with the Z-axis, and have the switch(es) itself fixed on the XY gantry.
     * For the X/Y-axis : have the finger on the gantry, and the switch on the base of the machine.
 * Optical switches such as OMRON's EE-SX-670 family have interesting advantages : 
-    * They can be used with 5 to 24Vdv
+    * They can be used with 5 to 24 Vdc
     * They can provide Normal Closed (NC) or Normal Open (NO) signal, so no need to invert the signal further down the processing.
     * They provide an optical indication of their state
     * They have very accurate opening/closing position, so they will provide accurate homing.

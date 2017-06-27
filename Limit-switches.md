@@ -2,7 +2,7 @@
 Limit Switches indicate to the controller that (one or more of the Axis of) the machine is trying to move beyond its limits. As an axis has two ends, you need two limit-switches per axis. If it is not important to know in which direction the axis exceeds its limits, those two switches may be connected 'in parallel' (logical OR), reducing the number of inputs to the controller.
 
 ### Homing
-Limit switches (or a set of similar extra switches) have another important use : Homing of the machine. As most machines have an open-loop control, and no absolute position feedback, at time of powering on, the Controller has no idea where all the axis are. In order to find out where the axis are, the Controller will 'slowly' move all the axis, one-by-one until a limit switch triggers. Then the Controller will set it's **Machine Coordinates** to zero.
+Limit switches have another important use : Homing of the machine. As most machines have an open-loop control, and no absolute position feedback, at time of powering on, the Controller has no idea where all the axis are. In order to find out where the axis are, the Controller will 'slowly' move all the axis, one-by-one until a limit switch triggers. Then the Controller will set it's **Machine Coordinates** to zero.
 
 This movement is typically done 'slowly' because the axis has limited travel beyond the limit switch (so-called 'post-travel'), and at the same time the axis has a limited maximum deceleration (it cannot stop 'immediately'). So the speed has to be reduced in order to allow the axis to stop within the travel distance beyond the closed limit switch. Otherwise the axis or limit-switch may be damaged.
 

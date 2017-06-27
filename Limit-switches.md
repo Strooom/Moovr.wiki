@@ -38,5 +38,5 @@ Because of the gooed repeatability and the 'unlimited' post-travel, I selected o
 * They can be used with 5 to 24 Vdc
 * They can provide Normal Closed (NC) or Normal Open (NO) signal, so no need to invert the signal further down the processing.
 * They provide an optical indication of their state
-* They have gooed repeatability (0.05 mm) so they will provide accurate homing.
+* They have good repeatability (0.05 mm) so they will provide accurate homing.
 One disadvantage is that they may give a false trigger due to dust or chips, so they may need regular cleaning.

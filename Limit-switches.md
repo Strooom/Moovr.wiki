@@ -33,14 +33,10 @@ False positives (false alarm) are mainly caused by electromagnetic interference 
 * Use shielded wires, if possible.
 
 
-## Mechanical vs Optical limit switches
-After experimenting with lots of limit-switch setups, I can recommend the following:
-* Keep the cables from the switches as short as possible:
-* Optical switches such as OMRON's EE-SX-670 family have interesting advantages : 
+## Mechanical vs Optical vs Magnetic limit switches
+Because of the gooed repeatability and the 'unlimited' post-travel, I selected optical switches such as OMRON's EE-SX-670 family: 
     * They can be used with 5 to 24 Vdc
     * They can provide Normal Closed (NC) or Normal Open (NO) signal, so no need to invert the signal further down the processing.
     * They provide an optical indication of their state
-    * They have very accurate opening/closing position, so they will provide accurate homing.
+    * They have gooed repeatability (0.05 mm) so they will provide accurate homing.
 One disadvantage is that they may give a false trigger due to dust or chips, so they may need regular cleaning.
-
-![Limit Switches](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Limit%20Switches.png)

@@ -1,6 +1,6 @@
-Mooov is CNC Controller
+Moovr is a CNC Motion Controller
 
-What makes Mooov unique ?  
+What makes Moovr unique ?  
 1. runs on low-cost, easy available hardware  
 2. high-quality trajectory and speed control  
 3. simple design for high reliability  
@@ -15,4 +15,4 @@ A PC has much more resources, but this platform is not designed for real-time pr
 Moving the CNC along the correct path, at the correct speed requires lots of calculations. Todays uControllers allow to do accurate **6 axis linear** and **helical** movement. At the same time they allow for higher-order speed profiles, optimizing the forces, speed and acceleration of the machine.
 
 ## complexity - reliability
-Mooov focuses on doing 1 thing only. We stick to the 80/20 Pareto 'rule'. The advantage is **reduced complexity** and improved **reliability**.
+Moovr focuses on doing 1 thing only. We stick to the 80/20 Pareto 'rule'. The advantage is **reduced complexity** and improved **reliability**.

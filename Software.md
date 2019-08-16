@@ -1,13 +1,13 @@
 ## Top-Level Architecture Diagram  
 
-Mooov consist of 4 building blocks:  
+Moovr consist of 4 building blocks:  
 
 1. **mainController** - a state-machine that does the overall control of the machine.  
 2. **Comms** - the communications interface towards the GUI.  
 3. **GCode** - interpreting GCode, checking the syntax and translating it into GCode state and Motions.  
 4. **Motion** - non-real-time and real-time control of the Motion.  
 
-![Software Top-level Block-diagram](https://github.com/Strooom/Mooov/blob/master/Documentation/images/Architecture%20Block-diagram.png)
+![Software Top-level Block-diagram](https://github.com/Strooom/Moovr/blob/master/Documentation/images/Architecture%20Block-diagram.png)
 
 The interfaces between the blocks are kept minimalistic and simple:  
 

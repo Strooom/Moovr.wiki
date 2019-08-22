@@ -10,3 +10,4 @@
 * [Software](https://github.com/Strooom/Moovr/wiki/Software)
   * [threads](https://github.com/Strooom/Moovr/wiki/Software---Threads)
   * [mainController](https://github.com/Strooom/Moovr/wiki/Software---mainController)
+* [FAQ](https://github.com/Strooom/Moovr/wiki/FAQ)

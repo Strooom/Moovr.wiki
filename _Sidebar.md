@@ -1,6 +1,10 @@
 **Documentation Wiki TOC**
 
 * [Home](https://github.com/Strooom/Moovr/wiki)
+* Features / Concepts
+  * [gCode support](https://github.com/Strooom/Moovr/wiki/G-Code-Support)
+  * [Reliability](https://github.com/Strooom/Moovr/wiki/Reliability)
+  * [Motion Profiles](https://github.com/Strooom/Moovr/wiki/Motion-Profile)
 * [Hardware](https://github.com/Strooom/Moovr/wiki/Hardware)
   * [Limit switches](https://github.com/Strooom/Moovr/wiki/Limit-switches)
 * [Software](https://github.com/Strooom/Moovr/wiki/Software)

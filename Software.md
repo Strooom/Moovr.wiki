@@ -19,7 +19,7 @@ If you'd like to improve the real-time behaviour with, eg. a more computationall
 
 
 
-Porting Mooov to other hardware should also be restricted to Comms and Motion, as the other two modules have no hardware dependencies and should run on any hardware.
+Porting Moovr to other hardware should also be restricted to Comms and Motion, as the other two modules have no hardware dependencies and should run on any hardware.
 
 ## Error Handling  
 Many things can (and will) go wrong in a CNC Controller. Buffers can overflow, underrun, invalid GCode, Comms transmission errors, etc. In general the errors are all handled in 2 levels:  
@@ -27,7 +27,7 @@ Many things can (and will) go wrong in a CNC Controller. Buffers can overflow, u
 2. For 'non-fatal' errors, they are remembered as a 'lastError' in each of the modules, and the status-reporting can report them back to the GUI.  
 
 ## C++ and Object Orientation  
-Mooov is written in C++, but uses limited c++ specific features:  
+Moovr is written in C++, but uses limited c++ specific features:  
 * Code is encapsulated into Classes  
 * Constants are defined as 'enum class' enumerations instead of #define statements  
 
@@ -44,4 +44,4 @@ enum class arcPlane : uint8_t { XY, YZ, ZX, nmbrArcPlanes };
 
 
 ## Coding Style  
-Mooov uses WhiteSmith coding style. 
+Moovr uses WhiteSmith coding style. 

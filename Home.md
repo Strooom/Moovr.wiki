@@ -3,7 +3,7 @@ It controls the motors (and peripherals) of machines such as CNC, Laser-Cutter, 
 It receives motion instructions (typically GCODE) and translates this into movements of the motors of the machine.
 
 What makes Moovr unique ?  
-1. high-quality **trajectory **and **speed control**
+1. high-quality **trajectory ** and **speed control**
 2. runs on **low-cost**, easy available **hardware**
 3. supports a wide range of **applications**
 

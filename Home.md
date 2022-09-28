@@ -8,8 +8,8 @@ What makes Moovr unique ?
 3. supports a wide range of **applications**
 
 ## Trajectory and Speed control
-Trajectory : makes the physical machine move accurately along the intended 'path'.
-Speed Control : makes the machine execute this motion as fast and as smooth as possible
+* Trajectory : makes the physical machine move accurately along the intended 'path'.
+* Speed Control : makes the machine execute this motion as fast and as smooth as possible
 
 ## hardware
 Many existing CNC controllers run either on an Arduino, or on a Linux PC.  
